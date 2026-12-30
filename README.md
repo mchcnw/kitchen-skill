@@ -76,3 +76,7 @@ Version 0.1.0, early.
 
 - **Tried once:** the pass, on a small Python change with planted faults and a green test suite. It rejected the change and found every planted fault.
 - **Not yet tried:** a full service with several stations, merging and a refire.
+
+## Licence
+
+[MIT](LICENSE)
