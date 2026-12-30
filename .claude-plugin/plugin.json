@@ -1,0 +1,8 @@
+{
+  "name": "kitchen",
+  "version": "0.1.0",
+  "description": "Run a coding job like a professional kitchen: a head chef takes the order, stations cook in parallel, and nothing is served until it clears the pass.",
+  "author": { "name": "mchcnw", "url": "https://github.com/mchcnw" },
+  "repository": "https://github.com/mchcnw/kitchen-skill",
+  "keywords": ["orchestration", "subagents", "code-review", "quality"]
+}

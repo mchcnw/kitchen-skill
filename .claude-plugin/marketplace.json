@@ -1,0 +1,12 @@
+{
+  "name": "kitchen-skill",
+  "description": "The kitchen pattern for managing AI coding.",
+  "owner": { "name": "mchcnw" },
+  "plugins": [
+    {
+      "name": "kitchen",
+      "source": "./",
+      "description": "Run a coding job like a professional kitchen, with an independent quality check before anything is served."
+    }
+  ]
+}
